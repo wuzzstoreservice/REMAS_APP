@@ -2,18 +2,20 @@
 
 Aplikasi Android resmi **REMAS BAITURRAHMAN** (`id.baiturrahman.remas`) untuk absensi biometrik + GPS, transparansi kas & iuran, notulensi rapat & galeri kegiatan, pengumuman push, manajemen keanggotaan, serta modul ibadah harian lengkap.
 
-## Download APK Terbaru (v1.6.0)
-- **Direct Download (GitHub Releases):** [RemasBaiturrahman-v1.6.0.apk](https://github.com/wuzzstoreservice/REMAS_APP/releases/latest/download/RemasBaiturrahman-v1.6.0.apk)
+## Download APK Terbaru (v1.6.1)
+- **Direct Download (GitHub Releases):** [RemasBaiturrahman-v1.6.1.apk](https://github.com/wuzzstoreservice/REMAS_APP/releases/latest/download/RemasBaiturrahman-v1.6.1.apk)
 - **Ukuran:** 54M
 - **SHA-256:** `5950be9d4e59601e3359f73ce86657602130dc545feff211ade52bc6e73d0b5a`
 - **Package ID:** `id.baiturrahman.remas`
 
-## Fitur Lengkap (v1.0.0 – v1.6.0)
+## Fitur Lengkap (v1.0.0 – v1.6.1)
+- **v1.6.1 (Update Lokasi Otomatis):**
+  - **Jadwal Shalat & Kompas Kiblat Otomatis Lokasi Terkini:** Deteksi GPS cepat (indoor/outdoor), reverse-geocoding nama kelurahan/kecamatan/kota otomatis, sinkronisasi realtime di Beranda, Ibadah, Jadwal Shalat, & Kompas Kiblat.
 - **v1.6.0 (Fase 7 — Modul Ibadah & Redesign 4-Tab):**
-  - **Jadwal Shalat Offline (Kemenag RI):** Imsak, Subuh, Terbit, Dhuha, Dzuhur, Ashar, Maghrib, Isya + hitung mundur realtime & sinkron GPS otomatis.
-  - **Kompas Kiblat Presisi:** Sensor kompas native Android (`TYPE_ROTATION_VECTOR`) dengan indikator kunci arah Ka'bah & jarak ke Makkah.
-  - **Al-Qur'an Digital 114 Surah:** Teks Arab (ukuran font bisa diatur), Latin, Terjemahan Indonesia, Cache Offline otomatis per surah, & Bookmark Terakhir Baca.
-  - **Navigasi Super-App 4-Tab:** Beranda, Kegiatan (Absensi & Riwayat), Ibadah, Profil.
+  - Jadwal Shalat Offline (Kemenag RI: Imsak, Subuh, Terbit, Dhuha, Dzuhur, Ashar, Maghrib, Isya + Countdown Realtime).
+  - Kompas Kiblat Native Android (`TYPE_ROTATION_VECTOR`) + jarak ke Ka'bah.
+  - Al-Qur'an Digital 114 Surah (Arab, Latin, Terjemahan ID, Cache Offline & Bookmark Terakhir Baca).
+  - Navigasi Super-App 4-Tab: Beranda, Kegiatan, Ibadah, Profil.
 - **v1.5.0 (Fase 6):** Transparansi Kas & Iuran (+ Ekspor Excel Kas `.xlsx`), Notulensi & Galeri, Kelola Akun (Edit Profil, Ganti Password, serta Lupa Password/Ganti Email/WA via Persetujuan Admin), Multi-Admin & Audit Log.
 - **v1.4.0 (Fase 5):** Izin/Sakit digital, Statistik Keaktifan, Pengingat H-1 otomatis, Ekspor Excel `.xlsx`, Cek Update in-app.
 - **v1.3.0 (Fase 4):** Notifikasi Ganda (FCM Push + In-App Banner & Badge).
