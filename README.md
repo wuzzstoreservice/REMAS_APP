@@ -1,21 +1,21 @@
 # REMAS BAITURRAHMAN — Super-App Resmi Remaja Masjid Baiturrahman Pagutan
 
-Aplikasi Android resmi **REMAS BAITURRAHMAN** () untuk absensi biometrik + GPS, transparansi kas & iuran, notulensi rapat & galeri kegiatan, pengumuman push, manajemen keanggotaan, serta modul ibadah harian lengkap.
+Aplikasi Android resmi **REMAS BAITURRAHMAN** (`id.baiturrahman.remas`) untuk absensi biometrik + GPS, transparansi kas & iuran, notulensi rapat & galeri kegiatan, pengumuman push, manajemen keanggotaan, serta modul ibadah harian lengkap.
 
 ## Download APK Terbaru (v1.6.0)
 - **Direct Download (GitHub Releases):** [RemasBaiturrahman-v1.6.0.apk](https://github.com/wuzzstoreservice/REMAS_APP/releases/latest/download/RemasBaiturrahman-v1.6.0.apk)
 - **Ukuran:** 54M
-- **SHA-256:** 
-- **Package ID:** 
+- **SHA-256:** `5950be9d4e59601e3359f73ce86657602130dc545feff211ade52bc6e73d0b5a`
+- **Package ID:** `id.baiturrahman.remas`
 
 ## Fitur Lengkap (v1.0.0 – v1.6.0)
 - **v1.6.0 (Fase 7 — Modul Ibadah & Redesign 4-Tab):**
   - **Jadwal Shalat Offline (Kemenag RI):** Imsak, Subuh, Terbit, Dhuha, Dzuhur, Ashar, Maghrib, Isya + hitung mundur realtime & sinkron GPS otomatis.
-  - **Kompas Kiblat Presisi:** Sensor kompas native Android () dengan indikator kunci arah Ka'bah & jarak ke Makkah.
+  - **Kompas Kiblat Presisi:** Sensor kompas native Android (`TYPE_ROTATION_VECTOR`) dengan indikator kunci arah Ka'bah & jarak ke Makkah.
   - **Al-Qur'an Digital 114 Surah:** Teks Arab (ukuran font bisa diatur), Latin, Terjemahan Indonesia, Cache Offline otomatis per surah, & Bookmark Terakhir Baca.
   - **Navigasi Super-App 4-Tab:** Beranda, Kegiatan (Absensi & Riwayat), Ibadah, Profil.
-- **v1.5.0 (Fase 6):** Transparansi Kas & Iuran (+ Ekspor Excel Kas ), Notulensi & Galeri, Kelola Akun (Edit Profil, Ganti Password, serta Lupa Password/Ganti Email/WA via Persetujuan Admin), Multi-Admin & Audit Log.
-- **v1.4.0 (Fase 5):** Izin/Sakit digital, Statistik Keaktifan, Pengingat H-1 otomatis, Ekspor Excel , Cek Update in-app.
+- **v1.5.0 (Fase 6):** Transparansi Kas & Iuran (+ Ekspor Excel Kas `.xlsx`), Notulensi & Galeri, Kelola Akun (Edit Profil, Ganti Password, serta Lupa Password/Ganti Email/WA via Persetujuan Admin), Multi-Admin & Audit Log.
+- **v1.4.0 (Fase 5):** Izin/Sakit digital, Statistik Keaktifan, Pengingat H-1 otomatis, Ekspor Excel `.xlsx`, Cek Update in-app.
 - **v1.3.0 (Fase 4):** Notifikasi Ganda (FCM Push + In-App Banner & Badge).
 - **v1.2.0 (Fase 3):** Absensi Hadir/Pulang 5-lapis (Biometrik/PIN, ECDSA AndroidKeyStore, Anti-Fake GPS, Geofencing).
 - **v1.1.0 (Fase 2):** Pengikatan 1 Akun = 1 HP & Reset Perangkat via Admin.
