@@ -5,12 +5,13 @@ Aplikasi Android resmi **REMAS BAITURRAHMAN** (`id.baiturrahman.remas`) untuk ab
 ## Download APK Terbaru (v1.6.1)
 - **Direct Download (GitHub Releases):** [RemasBaiturrahman-v1.6.1.apk](https://github.com/wuzzstoreservice/REMAS_APP/releases/latest/download/RemasBaiturrahman-v1.6.1.apk)
 - **Ukuran:** 54M
-- **SHA-256:** `5950be9d4e59601e3359f73ce86657602130dc545feff211ade52bc6e73d0b5a`
+- **SHA-256:** `5423d826e6ae8c965d2f2b7ade29a28e1a267a9ea3e09083b893db4d5d1292e6`
 - **Package ID:** `id.baiturrahman.remas`
 
 ## Fitur Lengkap (v1.0.0 – v1.6.1)
-- **v1.6.1 (Update Lokasi Otomatis):**
+- **v1.6.1 (Update Lokasi Otomatis & Modal Konfirmasi):**
   - **Jadwal Shalat & Kompas Kiblat Otomatis Lokasi Terkini:** Deteksi GPS cepat (indoor/outdoor), reverse-geocoding nama kelurahan/kecamatan/kota otomatis, sinkronisasi realtime di Beranda, Ibadah, Jadwal Shalat, & Kompas Kiblat.
+  - **Modal Popup Konfirmasi Keluar Aplikasi & Logout:** Tombol Back Android di halaman utama menampilkan popup konfirmasi keluar aplikasi (dari tab lain kembali ke Beranda dulu), serta popup konfirmasi saat menekan tombol Logout.
 - **v1.6.0 (Fase 7 — Modul Ibadah & Redesign 4-Tab):**
   - Jadwal Shalat Offline (Kemenag RI: Imsak, Subuh, Terbit, Dhuha, Dzuhur, Ashar, Maghrib, Isya + Countdown Realtime).
   - Kompas Kiblat Native Android (`TYPE_ROTATION_VECTOR`) + jarak ke Ka'bah.
